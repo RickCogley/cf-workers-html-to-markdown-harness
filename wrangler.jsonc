@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "account_id": "ab2ac8ca4000c79ae4a66377276585be",
+  "name": "html-to-markdown-harness",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-04-06",
+  "compatibility_flags": ["nodejs_compat_v2"],
+  "dev": {
+    "port": 8791,
+    "local_protocol": "http"
+  },
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": true, "head_sampling_rate": 1 },
+    "traces": { "enabled": true, "head_sampling_rate": 1 }
+  }
+  // Not for production deployment — experimental harness only.
+}
